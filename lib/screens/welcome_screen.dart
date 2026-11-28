@@ -23,6 +23,7 @@ class WelcomeScreen extends StatelessWidget {
           // A Column lays its children out top to bottom.
           child: Column(
             children: [
+              const Spacer(),
               // TODO 6: Put a `const Spacer()` here, and another one just
               // above the button's Row, so the button sits at the bottom and
               // the rest is centred.
@@ -102,6 +103,7 @@ Text(
               // TODO 5: Replace the Placeholder with the 'Get started' button:
               // a FilledButton whose onPressed is an empty function, `() {}`,
               // inside a Row and an Expanded, so it fills the width.
+              const Spacer(),
               Row(
   children: [
     Expanded(
